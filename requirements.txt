@@ -1,0 +1,7 @@
+python-telegram-bot==20.7
+selenium==4.16.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+requests==2.31.0
+pycryptodome==3.20.0
+lxml==4.9.4
